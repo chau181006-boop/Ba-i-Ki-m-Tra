@@ -7,7 +7,7 @@ const About = () => {
                 <p className="WebExperts fade_down show">Your Web Experts</p>
                 <div className="yer-exp-box-main">
                   <div className="yer-exp-box counter fade_down">
-                    <p className="degit count" data-count={07}>7</p>
+                    <p className="degit count" data-count={7}>7</p>
                     <div>
                       <p>+</p>
                       <p>Years Of Exp.</p>

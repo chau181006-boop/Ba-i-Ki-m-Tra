@@ -152,7 +152,7 @@ function App() {
                 <p className="WebExperts fade_down show">Chuyên Gia Web Của Bạn</p>
                 <div className="yer-exp-box-main">
                   <div className="yer-exp-box counter fade_down">
-                    <p className="degit count" data-count={07}>0</p>
+                    <p className="degit count" data-count={7}>0</p>
                     <div>
                       <p>+</p>
                       <p>Năm Kinh Nghiệm.</p>
